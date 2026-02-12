@@ -1,0 +1,14 @@
+# Distribution / packaging
+build/
+dist/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.bak
+*.tmp
